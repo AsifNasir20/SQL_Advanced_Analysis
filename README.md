@@ -20,27 +20,32 @@ I have organized my SQL queries, datasets, and query output screenshots into sep
 ## 📈 Analytical Topics Covered
 
 ### 1. 📅 Change Over Time Analysis
+
 - Analyze yearly and monthly sales trends.
 - Track total sales, customers, and quantities.
 - Apply SQL date functions.
 
 ### 2. 📊 Cumulative Analysis
+
 - Calculate monthly sales.
 - Generate running totals.
 - Calculate cumulative averages.
 - Apply window functions.
 
 ### 3. 📈 Performance Analysis
+
 - Compare product sales with average performance.
 - Analyze Year-over-Year (YoY) growth.
 - Compare current and previous-year performance.
 
 ### 4. 🧩 Part-to-Whole Analysis
+
 - Analyze category-wise sales contributions.
 - Calculate percentage contribution to overall sales.
 - Identify high-performing categories.
 
 ### 5. 👥 Data Segmentation
+
 - Segment products based on cost ranges.
 - Group customers into VIP, Regular, and New categories.
 - Analyze customer spending behaviour.
@@ -65,6 +70,28 @@ I have organized my SQL queries, datasets, and query output screenshots into sep
 - Average Selling Price.
 - Average Order Revenue.
 
+## 🖼️ SQL Query Showcase
+
+The following screenshots highlight selected SQL implementations and their outputs.
+
+### 1. SQL Views – Customer & Product Reporting
+
+<p align="center">
+  <img src="images/1.View.png" width="100%" alt="SQL Views and Reporting"/>
+</p>
+
+### 2. Common Table Expressions (CTEs)
+
+<p align="center">
+  <img src="images/2.CTE.png" width="100%" alt="SQL CTE Implementation"/>
+</p>
+
+### 3. Cumulative Analysis
+
+<p align="center">
+  <img src="images/3.Cumulative%20Analysis.png" width="100%" alt="SQL Cumulative Analysis"/>
+</p>
+
 ## 🛠️ Technical Skills & Concepts
 
 | Category | Skills / Concepts |
@@ -85,12 +112,8 @@ I have organized my SQL queries, datasets, and query output screenshots into sep
 |---|---|
 | `data/` | Source CSV datasets |
 | `queries/` | SQL analytical queries |
-| `images/` | Screenshots of SQL queries and their outputs |
+| `images/` | Screenshots of SQL queries and outputs |
 | `README.md` | Project documentation |
-
-## 🖼️ Query Screenshots
-
-Screenshots of my SQL practice and query outputs are available in the `images/` folder.
 
 ## 📚 Key Takeaways
 
@@ -112,7 +135,11 @@ Currently working at **Bisk Farm**, focusing on Power BI dashboards, data analys
 
 **Technical Skills:** Power BI | SQL | Advanced Excel | Data Analytics
 
-🔗 [GitHub Profile](https://github.com/AsifNasir20)
+### 📬 Connect with Me
+
+- **GitHub:** [AsifNasir20](https://github.com/AsifNasir20)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/asif-hossain-nasir?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **Email:** [asifnasir606@gmail.com](mailto:asifnasir606@gmail.com)
 
 ---
 
