@@ -137,10 +137,11 @@ Currently working at **Bisk Farm**, focusing on Power BI dashboards, data analys
 
 ### 📬 Connect with Me
 
-- **GitHub:** [AsifNasir20](https://github.com/AsifNasir20)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/asif-hossain-nasir?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - **Email:** [asifnasir606@gmail.com](mailto:asifnasir606@gmail.com)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/asif-hossain-nasir?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - **Portfolio:** [Asif Hossain Nasir](https://asifnasir20.github.io)
+- **GitHub:** [AsifNasir20](https://github.com/AsifNasir20)
+
 ---
 
 ⭐ This repository documents my continuous learning and practical SQL development.
